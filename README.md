@@ -66,4 +66,4 @@ This is an educational/portfolio project using a public, de-identified dataset. 
 
 ## Author
 
-**Ezekiel Ebuetse** — [GitHub](https://github.com/datawithezekiel) · [LinkedIn](https://linkedin.com/in/ezekiel-ebuetse) · [Portfolio](https://ezekielebuetse.com)
+**Ezekiel Ebuetse**, Data Scientist — [GitHub](https://github.com/datawithezekiel) · [LinkedIn](https://linkedin.com/in/ezekiel-ebuetse) · [Portfolio](https://ezekielebuetse.com)
